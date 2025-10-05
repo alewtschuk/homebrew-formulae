@@ -1,8 +1,8 @@
 class Rmapp < Formula
   desc "macOS CLI app uninstaller"
   homepage "https://github.com/alewtschuk/rmapp"
-  url "https://github.com/alewtschuk/rmapp/releases/download/v1.0.1/rmapp-v1.0.1-macos-universal.tar.gz"
-  sha256 "ae06f9d31cdc8115e54bf5c41af4c161d38d1f35d33f118eb221f40091213d37"
+  url "https://github.com/alewtschuk/rmapp/releases/download/v1.1.0/rmapp-v1.1.0-macos-universal.tar.gz"
+  sha256 "6f509f1f5451961786851301e6439a5db16b2789e9b12e5008292489687e25e5"
   license "MIT"
 
   def install
